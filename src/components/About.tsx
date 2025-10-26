@@ -17,18 +17,18 @@ const About = () => {
             </p>
             
             <p>
-              We work closely with families to understand each child's strengths and challenges, providing compassionate guidance every step of the way. Our team is dedicated to helping children with special needs, learning difficulties, and dyslexia reach their full potential.
+              We work closely with families to understand each child's strengths and challenges, providing compassionate guidance every step of the way. Our team is dedicated to helping children with special needs, learning difficulties reach their full potential.
             </p>
           </div>
 
           <div className="mt-12 grid grid-cols-1 md:grid-cols-3 gap-8">
             <div className="p-6 rounded-xl bg-background/60 backdrop-blur-sm border border-border/50">
-              <div className="text-4xl font-bold text-primary mb-2">100+</div>
+              <div className="text-4xl font-bold text-primary mb-2">10000+</div>
               <div className="text-muted-foreground">Children Supported</div>
             </div>
             
             <div className="p-6 rounded-xl bg-background/60 backdrop-blur-sm border border-border/50">
-              <div className="text-4xl font-bold text-primary mb-2">10+</div>
+              <div className="text-4xl font-bold text-primary mb-2">25+</div>
               <div className="text-muted-foreground">Years Experience</div>
             </div>
             

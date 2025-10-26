@@ -1,7 +1,12 @@
+"use client";
 import { Button } from "@/components/ui/button";
 import { Mail, Phone, Calendar } from "lucide-react";
 
 const Contact = () => {
+  const handleBookConsultation = () => {
+    console.log("Booking consultation");
+    window.open('https://calendly.com/aekarupa/free-educational-consultation', '_blank');
+  };
   return (
     <section id="contact" className="section-padding bg-secondary/30">
       <div className="container-custom">
@@ -27,12 +32,12 @@ const Contact = () => {
                   <Phone className="h-6 w-6 text-primary" />
                 </div>
                 <h3 className="font-semibold mb-2 text-foreground">WhatsApp</h3>
-                <p className="text-sm text-muted-foreground">+91-XXXXXXXXXX</p>
+                <p className="text-sm text-muted-foreground">+91-9842878376</p>
               </div>
             </a>
 
             <a 
-              href="mailto:info@aekarupa.com"
+              href="mailto:aekarupa@gmail.com"
               className="group"
             >
               <div className="p-6 rounded-xl bg-background border border-border/50 hover:shadow-lg transition-all duration-300 hover:-translate-y-1 text-center">
@@ -40,7 +45,7 @@ const Contact = () => {
                   <Mail className="h-6 w-6 text-primary" />
                 </div>
                 <h3 className="font-semibold mb-2 text-foreground">Email</h3>
-                <p className="text-sm text-muted-foreground">info@aekarupa.com</p>
+                <p className="text-sm text-muted-foreground">aekarupa@gmail.com</p>
               </div>
             </a>
 
@@ -62,6 +67,7 @@ const Contact = () => {
             <Button 
               size="lg"
               className="text-base px-8 py-6"
+              onClick={handleBookConsultation}
             >
               <Calendar className="mr-2 h-5 w-5" />
               Book Your Free Consultation

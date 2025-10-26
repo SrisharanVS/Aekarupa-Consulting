@@ -1,15 +1,19 @@
+"use client";
 import { Button } from "@/components/ui/button";
 import { Calendar, MessageCircle } from "lucide-react";
-import heroBackground from "@/assets/hero-background.jpg";
 
 const Hero = () => {
+  const handleBookConsultation = () => {
+    console.log("Booking consultation");
+    window.open('https://calendly.com/aekarupa/free-educational-consultation', '_blank');
+  };
   return (
     <section className="relative min-h-[90vh] flex items-center justify-center overflow-hidden">
       {/* Background Image with Overlay */}
       <div 
         className="absolute inset-0 z-0"
         style={{
-          backgroundImage: `url(${heroBackground})`,
+          backgroundImage: `url('/hero-background.jpg')`,
           backgroundSize: 'cover',
           backgroundPosition: 'center',
         }}
@@ -31,19 +35,20 @@ const Hero = () => {
           <Button 
             size="lg" 
             className="text-base px-8 py-6 shadow-lg hover:shadow-xl transition-all"
+            onClick={handleBookConsultation}
           >
             <Calendar className="mr-2 h-5 w-5" />
-            Book an Appointment
+            Book Your Free Consultation
           </Button>
           
-          <Button 
+          {/* <Button 
             size="lg" 
             variant="outline"
             className="text-base px-8 py-6 bg-background/80 backdrop-blur-sm hover:bg-background transition-all"
           >
             <MessageCircle className="mr-2 h-5 w-5" />
             Contact Us
-          </Button>
+          </Button> */}
         </div>
       </div>
 

@@ -1,10 +1,15 @@
+"use client";
+
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Menu, X } from "lucide-react";
-
+import Image from "next/image";
 const Navigation = () => {
   const [isOpen, setIsOpen] = useState(false);
-
+  const handleBookConsultation = () => {
+    console.log("Booking consultation");
+    window.open('https://calendly.com/aekarupa/free-educational-consultation', '_blank');
+  };
   const navLinks = [
     { href: "#services", label: "Services" },
     { href: "#solutions", label: "Solutions" },
@@ -17,10 +22,13 @@ const Navigation = () => {
     <nav className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-lg border-b border-border/50">
       <div className="container-custom">
         <div className="flex items-center justify-between h-16">
-          {/* Logo */}
-          <a href="#" className="text-xl md:text-2xl font-playfair font-bold text-primary">
-            Aekarupa
-          </a>
+          <div className="flex items-center gap-2">
+            {/* Logo */}
+            <Image src="/favicon.ico" onClick={() => window.location.href = '/'} alt="Aekarupa" width={100} height={100} />
+            <a href="/" className="text-xl md:text-2xl font-playfair font-bold text-primary">
+              Aekarupa
+            </a>
+          </div>
 
           {/* Desktop Navigation */}
           <div className="hidden md:flex items-center gap-8">
@@ -33,7 +41,7 @@ const Navigation = () => {
                 {link.label}
               </a>
             ))}
-            <Button size="sm">Book Appointment</Button>
+            <Button size="sm" onClick={handleBookConsultation}>Book Appointment</Button>
           </div>
 
           {/* Mobile Menu Button */}
@@ -59,7 +67,7 @@ const Navigation = () => {
                   {link.label}
                 </a>
               ))}
-              <Button size="sm" className="mt-2">Book Appointment</Button>
+              <Button size="sm" className="mt-2" onClick={handleBookConsultation}>Book Appointment</Button>
             </div>
           </div>
         )}

@@ -9,7 +9,7 @@ const testimonials = [
   {
     quote: "The personalized approach made all the difference. Our daughter's confidence has grown tremendously.",
     author: "Parent of 10-year-old",
-    role: "Dyslexia Support"
+    role: "Learning Difficulties Support"
   },
   {
     quote: "Finally, a consultancy that truly understands the unique needs of every child. Highly recommended!",
