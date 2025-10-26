@@ -4,6 +4,8 @@ import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Menu, X } from "lucide-react";
 import Image from "next/image";
+import Link from "next/link";
+
 const Navigation = () => {
   const [isOpen, setIsOpen] = useState(false);
   const handleBookConsultation = () => {
@@ -25,9 +27,9 @@ const Navigation = () => {
           <div className="flex items-center gap-2">
             {/* Logo */}
             <Image src="/favicon.ico" onClick={() => window.location.href = '/'} alt="Aekarupa" width={100} height={100} />
-            <a href="/" className="text-xl md:text-2xl font-playfair font-bold text-primary">
+            <Link href="/" className="text-xl md:text-2xl font-playfair font-bold text-primary">
               Aekarupa
-            </a>
+            </Link>
           </div>
 
           {/* Desktop Navigation */}
